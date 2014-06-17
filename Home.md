@@ -118,10 +118,3 @@ m d:n[12]
 ```css
 y m:n[-x+3] d:n[x+1]:n[-x+1]
 ```
-
-**2006, 2012 and 2004's alternate month's saturdays **
-```css
-y#2006, y#2012, y#2004{
-    & m:n[2x] d.sat
-}
-```
