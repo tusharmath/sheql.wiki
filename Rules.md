@@ -43,25 +43,30 @@ Properties are like css classes applied on tags. Each tag has its own set of cla
 
 Filters can be applied on any type of element. They can use the element's properties also.
 
-1. `dot`: use it to filter out elements that have the specified property.
+###Dot notation 
+Use it to filter out elements that have the specified property.
+
 ```css
 y.365d /*Selects non-leap years*/
 m.jan  /*Select the month January*/
 ```
 
-2. `exclamation`: use it to filter out elements that do NOT have the specified property.
+###exclamation notation
+Use it to filter out elements that do NOT have the specified property.
 ```css
 m!jan /*all months except january*/
 ```
 
-3. `nth element`: use it to filter out the nth element
+###nth element
+Use it to filter out the nth element
 ```css
 d:n[x+3] /*All days except the first 2*/
 d:n[3]   /*3 day only*/
 d:n[2x]  /*All alternate days*/
 ```
 
-3. `lth element`: use it to filter out the nth element for the last element
+###lth element
+Use it to filter out the nth element for the last element.
 ```css
 d:l[x+3] /*All days except the last 2*/
 ```
